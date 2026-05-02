@@ -1,15 +1,14 @@
 # Sugary (Android Kotlin)
 
-A starter structure for a sugar-tracking Android app in Kotlin/Compose.
+A more complete Kotlin/Compose architecture for sugar tracking with SQLite persistence, timeline graphing, and CSV export.
 
-## Current behavior
-- Tracks sugar entries in **grams**.
-- Example preloaded item:
-  - `title: oatmeal`
-  - `amount: 14.5 grams`
-- Computes total sugar grams.
+## Included now
+- **SQLite via Room** (`SugaryDatabase`, `SugarEntryDao`, `SugarRepository`).
+- **Gram-based sugar entries** with title, date, and amount.
+- **Modern Material 3 UI structure** with cards, top app bar, and tonal actions.
+- **Timeline graph** rendered with Compose `Canvas`.
+- **CSV export** helper that emits `date,title,grams` rows.
 
-## Next planned features
-- Material 3 expressive UI polish.
-- Timeline with progress graph.
-- CSV export with dates.
+## Example
+- title: `oatmeal`
+- amount: `14.5 grams`
